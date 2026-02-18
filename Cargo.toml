@@ -48,4 +48,6 @@ tiny-keccak = { version = "2.0.2", features = ["keccak"] }
 [profile.release]
 lto = "fat"
 codegen-units = 1
+panic = "abort"
+strip = "symbols"
 incremental = false
