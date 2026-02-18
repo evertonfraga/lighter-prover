@@ -42,8 +42,10 @@ clap_derive = { version = "4.0.0-rc.1" }
 # Dev dependencies
 tiny-keccak = { version = "2.0.2", features = ["keccak"] }
 
-[profile.release]
-incremental = true
-
-# [patch."https://github.com/elliottech/plonky2.git"]
+[patch."https://github.com/elliottech/plonky2.git"]
 # plonky2={path = "../plonky2/plonky2"}
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+incremental = false
